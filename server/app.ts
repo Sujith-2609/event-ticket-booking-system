@@ -2,6 +2,7 @@ import express from 'express';
 import { openDatabase } from './db.ts';
 import { authentication } from './auth.ts';
 import { errors } from './errors.ts';
+import { eventRoutes } from './events.ts';
 
 export function createApplication(path: string, now: () => number = Date.now) {
   const db = openDatabase(path);
@@ -11,6 +12,7 @@ export function createApplication(path: string, now: () => number = Date.now) {
   const auth = authentication(db, now);
   app.use('/api/auth', auth.router);
   app.use('/api', auth.protect);
+  app.use('/api/events', eventRoutes(db, now));
   app.use('/api', (_req, res) => { res.status(404).json({ error: 'Endpoint not found.' }); });
   app.use(errors);
   return { app, db };
