@@ -17,19 +17,24 @@
     "admin": "node server/admin.ts"
   },
   "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/dm-serif-text": "^5.3.1",
     "express": "^5.2.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.2",
     "@types/express": "^5.0.0",
     "@types/node": "^24.0.0",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
-    "typescript": "~5.9.3",
-    "vite": "^7.2.0",
-    "tailwindcss": "^3.4.17",
     "autoprefixer": "^10.4.0",
-    "postcss": "^8.5.0"
+    "postcss": "^8.5.0",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0"
   }
 }
