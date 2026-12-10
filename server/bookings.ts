@@ -1,7 +1,7 @@
 import { Router } from 'express';
 import type { DatabaseSync } from 'node:sqlite';
 import { transaction } from './db.ts';
-import { count, findEvent } from './events.ts';
+import { count, findEvent } from './event-model.ts';
 import { ApiError } from './errors.ts';
 
 const selectBookings = `SELECT b.id,b.userId,b.tickets,b.totalCents,b.bookedAt,b.status,
