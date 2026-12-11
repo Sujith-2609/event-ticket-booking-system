@@ -14,7 +14,8 @@
     "coverage": "node --experimental-test-coverage --test-coverage-include=server/*.ts --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "seed": "node server/seed.ts",
-    "admin": "node server/admin.ts"
+    "admin": "node server/admin.ts",
+    "test:browser": "playwright test"
   },
   "dependencies": {
     "@fontsource/barlow-condensed": "^5.3.1",
