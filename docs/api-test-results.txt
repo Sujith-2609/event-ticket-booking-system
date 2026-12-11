@@ -1,0 +1,38 @@
+✔ registration persists a normal user, hashes secrets and issues a working bearer token (661.7899ms)
+✔ rejects duplicate normalized email, invalid credentials and malformed registration (561.6215ms)
+✔ all event and booking endpoints require a valid token (124.9837ms)
+✔ booking stores owner, time, ticket count and historical total in personal history (832.1327ms)
+✔ invalid quantities, missing events and overselling leave inventory and history intact (459.0695ms)
+✔ simultaneous requests cannot claim the same last seats (403.8714ms)
+✔ only the owner may cancel, and two cancellation attempts restore seats once (429.6032ms)
+✔ booking and cancellation close exactly at the start time (1000.0555ms)
+✔ removing a listed event preserves existing booking records and owner cancellation (1907.285ms)
+✔ organizer inventory includes past events and requires an admin account (684.1155ms)
+✔ only admins create, edit, remove and replenish events (390.9365ms)
+✔ event codes are unique across create and update and failures preserve the event (233.41ms)
+✔ upcoming listings are time ordered and support combined inclusive search criteria (243.5879ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6919.1965
+ℹ start of coverage report
+ℹ ----------------------------------------------------------------
+ℹ file            | line % | branch % | funcs % | uncovered lines
+ℹ ----------------------------------------------------------------
+ℹ server          |        |          |         | 
+ℹ  app.ts         |  96.67 |   100.00 |   66.67 | 26
+ℹ  auth.ts        | 100.00 |    92.86 |  100.00 | 
+ℹ  bookings.ts    | 100.00 |   100.00 |  100.00 | 
+ℹ  db.ts          | 100.00 |   100.00 |  100.00 | 
+ℹ  errors.ts      |  72.00 |    57.14 |  100.00 | 18-24
+ℹ  event-model.ts | 100.00 |   100.00 |  100.00 | 
+ℹ  events.ts      | 100.00 |    91.30 |  100.00 | 
+ℹ  search.ts      | 100.00 |    97.14 |  100.00 | 
+ℹ ----------------------------------------------------------------
+ℹ all files       |  98.48 |    94.37 |   97.62 | 
+ℹ ----------------------------------------------------------------
+ℹ end of coverage report
